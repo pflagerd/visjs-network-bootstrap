@@ -2,7 +2,7 @@
 <html lang="en" >
 <head>
   <meta charset="UTF-8">
-  <title>CodePen - Vis Network | Basic usage</title>
+  <title></title>
   <style>
     body {
       padding: 0;
@@ -11,7 +11,7 @@
       overflow-y: hidden;
     }
 
-    #mynetwork {
+    #network {
       width: 100vw;
       height: 100vh;
     }
@@ -21,7 +21,7 @@
 <!-- partial:index.partial.html -->
 <p>Create a simple network with some nodes and edges.</p>
 
-<div id="mynetwork"></div>
+<div id="network"></div>
 
   <script src='https://visjs.github.io/vis-network/standalone/umd/vis-network.min.js'></script>
   <script>
@@ -44,7 +44,7 @@
     ];
 
     // create a network
-    let container = document.getElementById("mynetwork");
+    let container = document.getElementById("network");
     let data = {
       nodes: new vis.DataSet(nodes),
       edges: new vis.DataSet(edges),
