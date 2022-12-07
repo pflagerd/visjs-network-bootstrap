@@ -5,9 +5,6 @@
     <title></title>
 </head>
 <body>
-<!-- partial:index.partial.html -->
-<p>Create a simple network with some nodes and edges.</p>
-
 <script src='https://visjs.github.io/vis-network/standalone/umd/vis-network.min.js'></script>
 <script>
     document.body.style.margin = '0';
@@ -15,15 +12,24 @@
     document.body.style.overflowX = 'hidden';
     document.body.style.overflowY = 'hidden';
 
-    let Bracket = {name: "Bracket Project"};
-    let Contracting = {name: "Contracting"};
-    let Drawing = {name: "Drawing"};
-    let Education = {name: "Education"};
-    let Employment = {name: "Employment"};
-    let Garage = {name: "Garage"};
-    let InteractiveCurvesAndSurfaces = {name: "Interactive Curves And Surfaces ThreeJS"};
-    let Studio = {name: "Studio"};
-    let ComputerRack = {name: "Computer Rack"};
+    let graph = {
+        Bracket : {name: "Bracket Project"},
+        ComputerRack : {
+            name: "Computer Rack",
+            ComputerRackTop: {
+                name: "Steel Top",
+                SteelPlate: {name: "Steel Plate (Uncut)", status: "Ordered from Amazon. Awaiting delivery"},
+                SteelAngle: {name: "Steel 1 1/2 Angle 72", status: "Waiting at Home Depot"},
+            },
+        },
+        Contracting : {name: "Contracting"},
+        Drawing : {name: "Drawing"},
+        Education : {name: "Education"},
+        Employment : {name: "Employment"},
+        Garage : {name: "Garage"},
+        InteractiveCurvesAndSurfaces : {name: "Interactive Curves And Surfaces ThreeJS"},
+        Studio : {name: "Studio"},
+    }
 
     // create an array with nodes
     let nodes = [
