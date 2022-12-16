@@ -13,15 +13,10 @@
     document.body.style.overflowY = 'hidden';
 
     let graph = {
-        Bracket : {name: "Bracket Project"},
-        ComputerRack : {
-            name: "Computer Rack",
-            ComputerRackTop: {
-                name: "Steel Top",
-                SteelPlate: {name: "Steel Plate (Uncut)", status: "Ordered from Amazon. Awaiting delivery"},
-                SteelAngle: {name: "Steel 1 1/2 Angle 72", status: "Waiting at Home Depot"},
-            },
-        },
+        Daniel : {fixed: {x: 1, y: 1}, to: ["Bracket", "Contracting", "Drawing", "Education", "Employment", "Garage", "InteractiveCurvesAndSurfaces", "Studio"], },
+        Bracket : {name: "Bracket Project", to: ["ComputerRack"]},
+        ComputerRack : { name: "Computer Rack", to: ["ComputerRackTop"]},
+        ComputerRackTop: {name: "Steel Top", to: ["SteelPlate", "SteelAngle"]},
         Contracting : {name: "Contracting"},
         Drawing : {name: "Drawing"},
         Education : {name: "Education"},
@@ -29,24 +24,18 @@
         Garage : {name: "Garage"},
         InteractiveCurvesAndSurfaces : {name: "Interactive Curves And Surfaces ThreeJS"},
         Studio : {name: "Studio"},
+        SteelPlate: {name: "Steel Plate (Uncut)", status: "Ordered from Amazon. Awaiting delivery"},
+        SteelAngle: {name: "Steel 1 1/2 Angle 72", status: "Waiting at Home Depot"},
     }
 
     // create an array with nodes
     let nodes = [
-        {id: 1, label: "Node 1"},
-        {id: 2, label: "Node 2"},
-        {id: 3, label: "Node 3"},
-        {id: 4, label: "Node 4"},
-        {id: 5, label: "Node 5"},
+        // {id: 100, label: "FIXED", x: 10, y:10, allowedToMoveX:true, allowedToMoveY: true},
     ];
 
     // create an array with edges
     let edges = [
-        {from: 1, to: 3},
-        {from: 1, to: 2},
-        {from: 2, to: 4},
-        {from: 2, to: 5},
-        {from: 3, to: 3},
+        // {from: 1, to: 3},
     ];
 
     // create a network
@@ -57,12 +46,47 @@
     document.body.appendChild(networkElement);
     document.title = 'network';
 
+    let maxId = 0;
+    for (let entity in graph) {
+        let label = graph[entity].name ? graph[entity].name : entity;
+        let node = {id: maxId++, label: label, mass: label.length };
+        graph[entity].id = node.id;
+        // if (graph[entity].fixed) {
+        //     node.fixed = true;
+        //     node.fixed.x = true;
+        //     node.fixed.y = true;
+        //     node.x = graph[entity].fixed.x;
+        //     node.y = graph[entity].fixed.y;
+        // }
+        nodes.push(node);
+    }
+
+    for (let entity in graph) {
+        if (graph[entity].to)
+            for (let nodeName of graph[entity].to) {
+                edges.push({from: graph[entity].id, to: graph[nodeName].id})
+            }
+    }
+
     let data = {
         nodes: new vis.DataSet(nodes),
         edges: new vis.DataSet(edges),
     };
-    let options = {};
-    new vis.Network(networkElement, data, options);
+    // let options = {width: window.innerWidth + 'px', height: window.innerHeight + 'px', physics: false};
+    let options = { /* layout: { randomSeed: 2 } */};
+    let network = new vis.Network(networkElement, data, options);
+    network.focus(graph.Daniel.id, {locked: false});
+    // network.moveTo({position: {x: 0, y: 0}});
+
+    // // Set the coordinate system of Network such that it exactly
+    // // matches the actual pixels of the HTML canvas on screen
+    // // this must correspond with the width and height set for
+    // // the networks container element.
+    // network.moveTo({
+    //     // position: {x: 0, y: 0},
+    //     // offset: {x: window.innerWidth/2, y: window.innerHeight/2},
+    //     scale: 1,
+    // })
 </script>
 </body>
 </html>
