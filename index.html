@@ -63,10 +63,13 @@
     document.body.appendChild(networkElement);
     document.title = 'network';
 
+    let idToGraphEntity = {};
+
     let maxId = 0;
     for (let entity in graph) {
         let label = graph[entity].name ? graph[entity].name : entity;
-        let node = {id: maxId++, label: label, mass: label.length };
+        let node = {id: maxId++, label: label, mass: label.length, entity: entity };
+        idToGraphEntity[node.id] = graph[entity];
         graph[entity].id = node.id;
         // if (graph[entity].fixed) {
         //     node.fixed = true;
@@ -94,6 +97,14 @@
     let network = new vis.Network(networkElement, data, options);
     network.focus(graph.Daniel.id, {locked: false});
     // network.moveTo({position: {x: 0, y: 0}});
+    network.on( 'click', function(properties) {
+        console.log('clicked node ' + properties.nodes);
+        for (let node of properties.nodes) {
+            if (idToGraphEntity[node].url) {
+                window.open(idToGraphEntity[node].url);
+            }
+        }
+    });
 
     // // Set the coordinate system of Network such that it exactly
     // // matches the actual pixels of the HTML canvas on screen
