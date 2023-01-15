@@ -13,8 +13,10 @@
     document.body.style.overflowY = 'hidden';
 
     let graph = {
-        Daniel : {fixed: {x: 1, y: 1}, to: ["_3DPrinting", "Bracket", "Contracting", "ComputerRack", "Drawing", "Education", "Employment", "Garage", "InteractiveCurvesAndSurfaces", "Studio"], },
+        Daniel : {fixed: {x: 1, y: 1}, to: ["_3DPrinting", "Bracket", "Contracting", "ComputerRack", "Drawing", "Education", "Employment", "Garage", "InteractiveCurvesAndSurfaces", "Investing", "Studio"], },
 
+        AAndD: {name: "Algorithms & Data Structures"},
+        _3DPrinting: {name: "3D Printing", to: ["CrealityPrinter"]},
         Bracket : {name: "Bracket Project", to: ["BracketImageSearch", "BracketManufacturerSearch", "BracketOnePageSellSheet",  "BracketOneMinuteSellVideo", "BracketPatentSearch", "BracketProvisionalPatentApplication", "BracketRetailerSearch", "BracketSinglePageWebSite", "BracketWholesalerSearch", "InventRightTV"]},
         BracketImageSearch: {name: "Google Image Search", to: ["ShelfBracketGoogleImageSearch", "ExpoDesignDepthXTheShelfClipShelfKitSetFrostedChrome", "GlassShelfSupport", "WallMountGlassShelfBracketSearch"]},
         BracketManufacturerSearch: {name: "Bracket Manufacturer Search"},
@@ -30,22 +32,24 @@
         Contracting : {name: "Contracting"},
         CrealityPrinter: {name: "Set up Creality Printer", to:["CrealityPrinterTestPrint"]},
         CrealityPrinterTestPrint: {name: "Do built-in test print"},
+        DiscoverThreeJSDotCom: {name: "discoverthreejs.com"},
         Drawing : {name: "Drawing"},
-        ExpoDesignDepthXTheShelfClipShelfKitSetFrostedChrome : {name: "Expo Design 6\" x 24\" \"The Shelf Clip\" Shelf Kit - Set (Frosted Chrome)", url: "https://hardwarehut.com/products/295458/expo-design-depth-x-the-shelf-clip-shelf-kit-set-frosted-chrome"},
-        Education : {name: "Education"},
+        Education : {name: "Education", to: ["AAndD", "ThreeJS"]},
         Employment : {name: "Employment"},
+        ExpoDesignDepthXTheShelfClipShelfKitSetFrostedChrome : {name: "Expo Design 6\" x 24\" \"The Shelf Clip\" Shelf Kit - Set (Frosted Chrome)", url: "https://hardwarehut.com/products/295458/expo-design-depth-x-the-shelf-clip-shelf-kit-set-frosted-chrome"},
         Garage : {name: "Garage"},
         GlassShelfBracketsSearch: {name: "Glass Shelf Brackets", url: "https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.fabglassandmirror.com%2Fmedia%2Fcatalog%2Fproduct%2Fb%2Fr%2Fbrushed-nickel-1_1_1.jpg&imgrefurl=https%3A%2F%2Fwww.fabglassandmirror.com%2Fhardware%2Fshelf-brackets&tbnid=1r_1RMWfm4586M&vet=10CPMBEDMozAFqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAJ..i&docid=Vqo-DquM8bYznM&w=1200&h=1200&q=shelf%20bracket&hl=en&authuser=0&ved=0CPMBEDMozAFqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAJ"},
         GlassShelfSupport: {name: "Glass Shelf Support", url: "https://www.google.com/search?q=glass+shelf+supports&tbm=isch&hl=en&authuser=0&sa=X&ved=2ahUKEwiv-v2CyJj8AhVxIDQIHSufAgEQtI8BKAB6BAgAEDM&biw=2047&bih=1169"},
         InteractiveCurvesAndSurfaces : {name: "Interactive Curves And Surfaces ThreeJS"},
         InventRightTV: {name: "Create a process from InventRightTV", url: "https://www.youtube.com/inventRightTV"},
+        Investing : {name: "Investing"},
         Lowes: {name: "Lowes Hardware", url: "https://www.lowes.com/pl/Shelf-bracket--Shelving-brackets-hardware-Shelves-shelving-Storage-organization/4292787816?refinement=4294639559"},
-        _3DPrinting: {name: "3D Printing", to: ["CrealityPrinter"]},
         OilRubbedShelfBracket: {name: "Oil Rubbed Shelf Bracket", url: "https://www.google.com/imgres?imgurl=https%3A%2F%2Fdgm.azureedge.net%2Fproducts%2Flg%2Fruboilbronasb.png&imgrefurl=https%3A%2F%2Fwww.dullesglassandmirror.com%2Fstore%2Foil-rubbed-bronze-adjustable-shelf-bracket-DL631ORB.aspx&tbnid=2RkjOPJKYOdpjM&vet=10CLEBEDMogwNqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAL..i&docid=6FuHu49a2Zs4IM&w=450&h=394&q=shelf%20bracket&hl=en&authuser=0&ved=0CLEBEDMogwNqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAL"},
         ShelfBracketGoogleImageSearch: {name: "\"Shelf Bracket\" Google Image Search",  to: ["GlassShelfBracketsSearch", "OilRubbedShelfBracket"]},
         Studio : {name: "Studio"},
         SteelPlate: {name: "Steel Plate (Uncut)", status: "Ordered from Amazon. Awaiting delivery"},
         SteelAngle: {name: "Steel 1 1/2 Angle 72", status: "Waiting at Home Depot"},
+        ThreeJS: {name: "threejs.org", to:["DiscoverThreeJSDotCom"]},
         WallMountGlassShelfBracketSearch: {name: "\"wall mount glass shelf bracket\" search", url: "https://www.google.com/search?q=wall+mount+glass+shelf+bracket&tbm=isch&hl=en&authuser=0&sa=X&ved=2ahUKEwjSv7uXyJj8AhVFAzQIHUZnAbgQtI8BKAB6BAgAEDc&biw=2047&bih=1169"},
     }
 
