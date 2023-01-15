@@ -13,7 +13,8 @@
     document.body.style.overflowY = 'hidden';
 
     let graph = {
-        Daniel : {fixed: {x: 1, y: 1}, to: ["Bracket", "Contracting", "ComputerRack", "Drawing", "Education", "Employment", "Garage", "InteractiveCurvesAndSurfaces", "Studio"], },
+        Daniel : {fixed: {x: 1, y: 1}, to: ["_3DPrinting", "Bracket", "Contracting", "ComputerRack", "Drawing", "Education", "Employment", "Garage", "InteractiveCurvesAndSurfaces", "Studio"], },
+
         Bracket : {name: "Bracket Project", to: ["BracketImageSearch", "BracketManufacturerSearch", "BracketOnePageSellSheet",  "BracketOneMinuteSellVideo", "BracketPatentSearch", "BracketProvisionalPatentApplication", "BracketRetailerSearch", "BracketSinglePageWebSite", "BracketWholesalerSearch", "InventRightTV"]},
         BracketImageSearch: {name: "Google Image Search", to: ["ShelfBracketGoogleImageSearch", "ExpoDesignDepthXTheShelfClipShelfKitSetFrostedChrome", "GlassShelfSupport", "WallMountGlassShelfBracketSearch"]},
         BracketManufacturerSearch: {name: "Bracket Manufacturer Search"},
@@ -27,6 +28,8 @@
         ComputerRack : { name: "Computer Rack", to: ["ComputerRackTop"]},
         ComputerRackTop: {name: "Steel Top", to: ["SteelPlate", "SteelAngle"]},
         Contracting : {name: "Contracting"},
+        CrealityPrinter: {name: "Set up Creality Printer", to:["CrealityPrinterTestPrint"]},
+        CrealityPrinterTestPrint: {name: "Do built-in test print"},
         Drawing : {name: "Drawing"},
         ExpoDesignDepthXTheShelfClipShelfKitSetFrostedChrome : {name: "Expo Design 6\" x 24\" \"The Shelf Clip\" Shelf Kit - Set (Frosted Chrome)", url: "https://hardwarehut.com/products/295458/expo-design-depth-x-the-shelf-clip-shelf-kit-set-frosted-chrome"},
         Education : {name: "Education"},
@@ -37,6 +40,7 @@
         InteractiveCurvesAndSurfaces : {name: "Interactive Curves And Surfaces ThreeJS"},
         InventRightTV: {name: "Create a process from InventRightTV", url: "https://www.youtube.com/inventRightTV"},
         Lowes: {name: "Lowes Hardware", url: "https://www.lowes.com/pl/Shelf-bracket--Shelving-brackets-hardware-Shelves-shelving-Storage-organization/4292787816?refinement=4294639559"},
+        _3DPrinting: {name: "3D Printing", to: ["CrealityPrinter"]},
         OilRubbedShelfBracket: {name: "Oil Rubbed Shelf Bracket", url: "https://www.google.com/imgres?imgurl=https%3A%2F%2Fdgm.azureedge.net%2Fproducts%2Flg%2Fruboilbronasb.png&imgrefurl=https%3A%2F%2Fwww.dullesglassandmirror.com%2Fstore%2Foil-rubbed-bronze-adjustable-shelf-bracket-DL631ORB.aspx&tbnid=2RkjOPJKYOdpjM&vet=10CLEBEDMogwNqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAL..i&docid=6FuHu49a2Zs4IM&w=450&h=394&q=shelf%20bracket&hl=en&authuser=0&ved=0CLEBEDMogwNqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAL"},
         ShelfBracketGoogleImageSearch: {name: "\"Shelf Bracket\" Google Image Search",  to: ["GlassShelfBracketsSearch", "OilRubbedShelfBracket"]},
         Studio : {name: "Studio"},
