@@ -13,7 +13,7 @@
     document.body.style.overflowY = 'hidden';
 
     let graph = {
-        Daniel : {fixed: {x: 1, y: 1}, to: ["_3DPrinting", "Bracket", "Contracting", "ComputerRack", "Drawing", "Education", "Employment", "Garage", "InteractiveCurvesAndSurfaces", "Investing", "Studio"], },
+        Daniel : {fixed: {x: 1, y: 1}, to: ["_3DPrinting", "Bracket", "Contracting", "ComputerRack", "Drawing", "Education", "Employment", "Garage", "Health", "InteractiveCurvesAndSurfaces", "Investing", "Studio", "TheCompound"], },
 
         AAndD: {name: "Algorithms & Data Structures"},
         _3DPrinting: {name: "3D Printing", to: ["CrealityPrinter"]},
@@ -33,6 +33,8 @@
         CrealityPrinter: {name: "Set up Creality Printer", to:["CrealityPrinterTestPrint"]},
         CrealityPrinterTestPrint: {name: "Do built-in test print"},
         DiscoverThreeJSDotCom: {name: "discoverthreejs.com"},
+        DiverticularDisease: {name: "Diverticular Disease", to: ["Diverticulitis"] },
+        Diverticulitis: {name: "Acute Diverticulitis"},
         Drawing : {name: "Drawing"},
         Education : {name: "Education", to: ["AAndD", "FreeCAD", "ThreeJS"]},
         Employment : {name: "Employment"},
@@ -41,6 +43,7 @@
         Garage : {name: "Garage"},
         GlassShelfBracketsSearch: {name: "Glass Shelf Brackets", url: "https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.fabglassandmirror.com%2Fmedia%2Fcatalog%2Fproduct%2Fb%2Fr%2Fbrushed-nickel-1_1_1.jpg&imgrefurl=https%3A%2F%2Fwww.fabglassandmirror.com%2Fhardware%2Fshelf-brackets&tbnid=1r_1RMWfm4586M&vet=10CPMBEDMozAFqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAJ..i&docid=Vqo-DquM8bYznM&w=1200&h=1200&q=shelf%20bracket&hl=en&authuser=0&ved=0CPMBEDMozAFqFwoTCLiuxdvHmPwCFQAAAAAdAAAAABAJ"},
         GlassShelfSupport: {name: "Glass Shelf Support", url: "https://www.google.com/search?q=glass+shelf+supports&tbm=isch&hl=en&authuser=0&sa=X&ved=2ahUKEwiv-v2CyJj8AhVxIDQIHSufAgEQtI8BKAB6BAgAEDM&biw=2047&bih=1169"},
+        Health: {name: "Health", to: ["DiverticularDisease"]},
         InteractiveCurvesAndSurfaces : {name: "Interactive Curves And Surfaces ThreeJS"},
         InventRightTV: {name: "Create a process from InventRightTV", url: "https://www.youtube.com/inventRightTV"},
         Investing : {name: "Investing"},
@@ -50,6 +53,7 @@
         Studio : {name: "Studio"},
         SteelPlate: {name: "Steel Plate (Uncut)", status: "Ordered from Amazon. Awaiting delivery"},
         SteelAngle: {name: "Steel 1 1/2 Angle 72", status: "Waiting at Home Depot"},
+        TheCompound: {name: "The Compound"},
         ThreeJS: {name: "threejs.org", to:["DiscoverThreeJSDotCom"]},
         WallMountGlassShelfBracketSearch: {name: "\"wall mount glass shelf bracket\" search", url: "https://www.google.com/search?q=wall+mount+glass+shelf+bracket&tbm=isch&hl=en&authuser=0&sa=X&ved=2ahUKEwjSv7uXyJj8AhVFAzQIHUZnAbgQtI8BKAB6BAgAEDc&biw=2047&bih=1169"},
     }
