@@ -1,6 +1,6 @@
 github.com	git@github.com:pflagerd/visjs-network-bootstrap.git (fetch)
 github.com	git@github.com:pflagerd/visjs-network-bootstrap.git (push)
-origin	ssh://pflagerd@git.code.sf.net/p/pflagerd/vis-network-basic-usage (fetch)
-origin	ssh://pflagerd@git.code.sf.net/p/pflagerd/vis-network-basic-usage (push)
+origin	git@github.com:pflagerd/visjs-network-bootstrap.git (fetch)
+origin	git@github.com:pflagerd/visjs-network-bootstrap.git (push)
 sourceforge.net	ssh://pflagerd@git.code.sf.net/p/pflagerd/vis-network-basic-usage (fetch)
 sourceforge.net	ssh://pflagerd@git.code.sf.net/p/pflagerd/vis-network-basic-usage (push)
